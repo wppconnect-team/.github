@@ -1,93 +1,79 @@
+**English** | [Português (Brasil)](./README.pt-BR.md)
+
+<p align="center">
+  <a href="https://wppconnect.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://wppconnect-team.github.io/brand/wppconnect-dark.png" />
+      <img src="https://wppconnect-team.github.io/brand/wppconnect-light.png" alt="WPPConnect" width="220" height="121" />
+    </picture>
+  </a>
+</p>
+
 # WPPConnect Team
 
-[![Discord](https://img.shields.io/discord/844351092758413353?color=5865F2&label=Discord&logo=discord&style=flat)](https://discord.gg/JU5JGGKGNG)
-[![Telegram Group](https://img.shields.io/badge/Telegram-Group-32AFED?logo=telegram)](https://t.me/wppconnect)
-[![WhatsApp Group](https://img.shields.io/badge/WhatsApp-Group-25D366?logo=whatsapp)](https://chat.whatsapp.com/C1ChjyShl5cA7KvmtecF3L)
-[![YouTube](https://img.shields.io/youtube/channel/subscribers/UCD7J9LG08PmGQrF5IS7Yv9A?label=YouTube&logo=youtube)](https://www.youtube.com/c/wppconnect)
+Open-source tools for WhatsApp Web automation and integration.
 
-Open-source tools for building WhatsApp Web automations, bots, integrations,
-customer support flows, and messaging platforms.
+WPPConnect Team maintains libraries, servers and developer tools. Choose a project according to where your integration runs and how much of the session lifecycle you want to manage.
 
-WPPConnect helps developers turn WhatsApp Web into programmable infrastructure:
-start sessions, send and receive messages, work with media, listen to events,
-connect webhooks, and integrate WhatsApp conversations with the systems your
-team already uses.
+[Getting started](#getting-started) | [Documentation](#documentation) | [Contributing](#contributing) | [Support WPPConnect](#support-the-project)
 
-## Start here
+## Overview
 
-| If you need to... | Use this project |
+Use the ecosystem to build bots, consent-based messaging workflows and integrations with your existing systems. Projects expose different APIs and have their own requirements and licenses; read the selected repository before adopting it.
+
+## Features
+
+- Session pairing and lifecycle, text/media messaging and event handling.
+- Contacts, groups, chats and webhook-driven integrations, depending on the project.
+- Libraries, HTTP services, web interfaces and language-specific components.
+
+## Getting started
+
+Choose a project in the ecosystem table and follow its English or Brazilian Portuguese README for verified installation and a first working example.
+
+## Documentation
+
+- [Website and tutorials](https://wppconnect.io/)
+- [README standard](../docs/readme-standard/GUIDE.md)
+- [Security policy](../SECURITY.md)
+
+## WPPConnect ecosystem
+
+| Project | When to use it |
 | --- | --- |
-| Add WhatsApp Web automation directly to a Node.js app | [WPPConnect Library](https://github.com/wppconnect-team/wppconnect) |
-| Expose WhatsApp features through a ready-to-run REST API | [WPPConnect Server](https://github.com/wppconnect-team/wppconnect-server) |
-| Work close to the WhatsApp Web runtime and exported browser modules | [WA-JS](https://github.com/wppconnect-team/wa-js) |
-| Run a lighter server without a browser-based session model | [WPPConnect Server Go](https://github.com/wppconnect-team/wppconnect-server-go) |
-| Integrate WhatsApp automation into Delphi systems | [WPP4Delphi](https://github.com/wppconnect-team/wpp4delphi) |
+| [WPPConnect](https://github.com/wppconnect-team/wppconnect) | Embed browser automation in Node.js applications. |
+| [WPPConnect Server](https://github.com/wppconnect-team/wppconnect-server) | Use an HTTP API for sessions, messages and webhooks. |
+| [WPPConnect Manager](https://github.com/wppconnect-team/wppconnect-manager) | Operate compatible Server sessions and conversations through a web UI. |
+| [WA-JS](https://github.com/wppconnect-team/wa-js) | Run browser-side code in WhatsApp Web. |
+| [WPPConnect Server Go](https://github.com/wppconnect-team/wppconnect-server-go) | Evaluate a Go HTTP API with documented Node-route compatibility. |
+| [WPP4Delphi](https://github.com/wppconnect-team/WPP4Delphi) | Integrate WhatsApp Web in Delphi/Lazarus applications. |
+| [WA-Version](https://github.com/wppconnect-team/wa-version) | Investigate stored WhatsApp Web versions. |
+| [WA-Proto](https://github.com/wppconnect-team/wa-proto) | Work with protobuf message structures. |
 
-## What you can build
+## Support the project
 
-- Messaging bots for support, sales, operations, and internal workflows.
-- Multi-session services that send and receive text, images, audio, video, and
-  documents.
-- Webhook-driven integrations with CRMs, help desks, ERPs, AI/NLP services, and
-  custom backends.
-- Group, contact, chat, profile, and presence automation.
-- Real-time notification pipelines for events, message status updates, media,
-  and conversation activity.
+WPPConnect is maintained by an open-source community. Your support helps fund maintenance, infrastructure, documentation, and the people working on the ecosystem.
 
-## Core projects
+If WPPConnect helps your project or business, consider making a one-time contribution or becoming a recurring supporter.
 
-### [WPPConnect Library](https://github.com/wppconnect-team/wppconnect)
+**[Support WPPConnect on Open Collective](https://opencollective.com/wppconnect)**
 
-The main Node.js library for controlling WhatsApp Web sessions from your own
-application. Use it when you want maximum flexibility and direct access to the
-automation layer.
-
-### [WPPConnect Server](https://github.com/wppconnect-team/wppconnect-server)
-
-A REST API built on top of WPPConnect. Use it when you want a server that is
-already structured for sessions, tokens, routes, webhooks, media, and external
-system integrations.
-
-### [WA-JS](https://github.com/wppconnect-team/wa-js)
-
-The JavaScript layer that exports WhatsApp Web functions and exposes the `WPP`
-runtime. Use it when you need lower-level access to WhatsApp Web internals,
-browser injection, events, and module-level behavior.
-
-### [WPPConnect Server Go](https://github.com/wppconnect-team/wppconnect-server-go)
-
-A Go implementation focused on a lighter runtime and API compatibility with the
-Node server where possible. Use it when you want to explore a lower-resource
-server path.
-
-### Supporting projects
-
-- [WPP4Delphi](https://github.com/wppconnect-team/wpp4delphi): WPPConnect for
-  Delphi applications.
-- [WA-Version](https://github.com/wppconnect-team/wa-version): WhatsApp Web
-  version tracking for compatibility work.
-- [WA-Proto](https://github.com/wppconnect-team/wa-proto): protocol structures
-  and helpers for WhatsApp Web communication.
-
-## Community
-
-WPPConnect is built in the open by developers who use these tools in real
-automation and integration scenarios. Join the community to ask questions,
-follow releases, share examples, report issues, and help keep the ecosystem
-healthy as WhatsApp Web evolves.
-
-- [Discord](https://discord.gg/JU5JGGKGNG)
-- [Telegram](https://t.me/wppconnect)
-- [WhatsApp community](https://chat.whatsapp.com/C1ChjyShl5cA7KvmtecF3L)
-- [YouTube](https://www.youtube.com/c/wppconnect)
-- [Documentation](https://wppconnect.io/)
+Contributions are voluntary. Code, tests, examples, documentation, translations and well-described issues also help. Each repository preserves its own official funding beneficiaries.
 
 ## Contributing
 
-Issues, pull requests, examples, docs improvements, and compatibility reports
-are welcome. When opening an issue, include the project name, version, runtime,
-logs, and a minimal reproduction whenever possible.
+Read the selected repository's contributor guide. Report the project/runtime versions, minimal reproduction and sanitized logs. Update both README languages when setup, features, examples, licensing or funding changes. Never share keys or session files.
 
-WPPConnect is not affiliated with WhatsApp or Meta. Use these projects
-responsibly and review the terms, policies, and reliability requirements that
-apply to your use case.
+The [retained profile](../documentation/profile-reference.md) preserves previous project descriptions and community references.
+
+## Community and support
+
+- [Discord](https://discord.gg/JU5JGGKGNG)
+- [Telegram](https://t.me/wppconnect)
+- [YouTube](https://www.youtube.com/c/wppconnect)
+
+Existing WhatsApp community invitations are retained in the profile reference; confirm current availability with maintainers. Use repository issues for reproducible bugs and follow the security policy for private reports. WPPConnect is independent and not affiliated with or endorsed by WhatsApp or Meta.
+
+## License
+
+Each project has its own license and legal notices. This institutional repository does not currently declare a repository-wide license; maintainers need to define its terms. Do not apply website marketing language as a license for other projects.
